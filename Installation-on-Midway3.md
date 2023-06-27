@@ -45,6 +45,9 @@ cmake -S cmake -B $BUILD_PATH \
     -DPython_EXECUTABLE=${PYTHON_EXECUTABLE}
 
 cmake --build $BUILD_PATH --target install -j8
+
+cd $BUILD_PATH
+make install-python
 ```
 
 If the build succeeds, the shared library liblammps.so is installed into $INSTALL_PREFIX/lib64.
