@@ -22,6 +22,7 @@ Clone the LAMMPS repository
 ```sh
 git clone https://github.com/lammps/lammps.git
 cd lammps
+git checkout stable_23Jun2022_update4  # or any other branch you want to build
 ```
 
 Configure LAMMPS with KOKKOS and PYTHON packages, and install LAMMPS to the same location as the `pysages3` virtual environment
