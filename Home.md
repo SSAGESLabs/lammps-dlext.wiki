@@ -1,1 +1,1 @@
-Welcome to the lammps-dlext wiki!
+* [Installing LAMMPS and lammps-dlext on Midway3](https://github.com/SSAGESLabs/lammps-dlext/wiki/Installation-on-Midway3)
