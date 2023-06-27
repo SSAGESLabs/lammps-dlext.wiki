@@ -76,7 +76,7 @@ cmake --build $BUILD_PATH --target install -j4
 
 Alternatively to setting `CMAKE_PREFIX_PATH` you can directly set the following:
 
- - The path to `LAMMPS_ROOT` (most likely `$CONDA_PREFIX/lib64/cmake/LAMMPS`).
+ - The path to `LAMMPS_ROOT` (most likely `$CONDA_PREFIX/lib64/cmake/LAMMPS` if you installed LAMMPS as above).
  - When compiling with Kokkos support, the path to `Kokkos_ROOT` (likely to be `$CONDA_PREFIX/lib64/cmake/Kokkos`). See also [the Kokkos
    documentation](https://kokkos.github.io/kokkos-core-wiki/ProgrammingGuide/Compiling.html#using-kokkos-installed-package).
 
