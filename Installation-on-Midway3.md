@@ -37,7 +37,7 @@ python3 -c "from lammps import lammps; p = lammps()"
 
 You can check if `lammps` is listed in the `pysages3` env via `pip list`.
 
-Build LAMMPS dlext (this package)
+### Build and install lammps-dlext
 
 * Since the package is under development, it is reasonable to create a new virtual env cloned from `pysages3`
 ```
