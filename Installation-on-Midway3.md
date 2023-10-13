@@ -14,6 +14,7 @@ source activate pysages3
 
 Non-admin users should clone the pysages3 environment instead
 ```sh
+conda config --set pip_interop_enabled false  # otherwise the cloning step below may fail
 conda create --clone pysages3 --prefix=/path/to/pysages3-dev
 source activate /path/to/pysages3-dev
 ```
